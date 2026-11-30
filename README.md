@@ -5,7 +5,7 @@
 <h1 align="center">👋 Halo</h1>
 
 <p align="center">
-ASN • Mahasiswa Informatika • Data Analytics • Tech Enthusiast
+ASN • Informatics • Data Analytics • Tech Enthusiast
 </p>
 
 <p align="center">
@@ -15,8 +15,8 @@ ASN • Mahasiswa Informatika • Data Analytics • Tech Enthusiast
 
 ## 🚀 
 
-- 🏢 Aparatur Sipil Negara (ASN)
-- 🎓 Mahasiswa Informatika
+- 🏢 ASN
+- 🎓 Informatics
 
 ## 🛠️ 
 
@@ -45,13 +45,7 @@ ASN • Mahasiswa Informatika • Data Analytics • Tech Enthusiast
 </p>
 
 <p align="center">
-☕ Kode • Kopi • Belajar • Ulangi
+☕ Code • Coffee • Learn • Repeat
 </p>
 
 ---
-
-## 💡 Motto
-
-> "Belajar tidak pernah menguras pikiran. Setiap baris kode dan setiap kumpulan data adalah langkah menuju inovasi."
-
-</p>
