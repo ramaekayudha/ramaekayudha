@@ -5,7 +5,7 @@
 <h1 align="center">👋 Halo</h1>
 
 <p align="center">
-ASN • Mahasiswa Informatika • Data Analytics • Web Developer
+ASN • Mahasiswa Informatika • Data Analytics • Tech Enthusiast
 </p>
 
 <p align="center">
@@ -18,17 +18,14 @@ ASN • Mahasiswa Informatika • Data Analytics • Web Developer
 
 ---
 
-## 🚀 Tentang Saya
+## 🚀 
 
 - 🏢 Aparatur Sipil Negara (ASN)
 - 🎓 Mahasiswa Informatika
-- 📊 Tertarik pada Data Analytics & AI
-- 💻 Mengembangkan aplikasi web modern
-- 🚀 Mendukung transformasi digital pemerintahan
 
 ---
 
-## 🛠️ Teknologi
+## 🛠️ 
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nextjs,vue,vite,python,mysql,supabase,git,github,vscode" />
@@ -36,7 +33,7 @@ ASN • Mahasiswa Informatika • Data Analytics • Web Developer
 
 ---
 
-## ⚡ Fokus Saat Ini
+## ⚡
 
 <p align="center">
 
@@ -52,26 +49,8 @@ ASN • Mahasiswa Informatika • Data Analytics • Web Developer
 
 </p>
 
----
 
-## 📊 Statistik GitHub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?show_icons=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?theme=tokyonight" />
-</p>
-
----
-
-## ☕ Powered By Coffee
 
 <p align="center">
   <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="250" />
@@ -87,8 +66,4 @@ ASN • Mahasiswa Informatika • Data Analytics • Web Developer
 
 > "Belajar tidak pernah menguras pikiran. Setiap baris kode dan setiap kumpulan data adalah langkah menuju inovasi."
 
----
-
-<p align="center">
-⭐ Terima kasih telah berkunjung ⭐
 </p>
