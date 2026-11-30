@@ -1,319 +1,94 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A5ACD&height=250&section=header&text=Rama%20Eka%20Yudha&fontSize=50&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=Rama%20Eka%20Yudha&fontSize=50&fontColor=ffffff&animation=fadeIn" />
+</p>
+
+<h1 align="center">👋 Halo</h1>
+
+<p align="center">
+ASN • Mahasiswa Informatika • Data Analytics • Web Developer
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/ashutosh00710/github-readme-activity-graph/master/demo.svg">
-</p>
-
-<h1 align="center">👋 Hi, I'm Rama Eka Yudha</h1>
-
-<h3 align="center">
-ASN • Informatics Student • Data Analytics Enthusiast • Web Development Learner
-</h3>
-
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile;Pengadministrasi+Perkantoran+(ASN);Informatics+Student;Data+Analytics+Enthusiast;Web+Development+Learner;Digital+Transformation+Supporter;Always+Learning+Something+New+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=ASN+%7C+Mahasiswa+Informatika;Data+Analytics+Enthusiast;Web+Developer;Next.js+%7C+Vue.js+%7C+Supabase;Selalu+Belajar+Hal+Baru+🚀" />
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=ramaekayudha&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/ramaekayudha?style=for-the-badge" />
-<img src="https://img.shields.io/github/stars/ramaekayudha?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?label=Pengunjung+Profil&style=for-the-badge&color=0e75b6" />
 </p>
 
 ---
 
-# 🚀 About Me
+## 🚀 Tentang Saya
 
-```yaml
-Name      : Rama Eka Yudha
-Location  : Indonesia
-Occupation: ASN (Government Officer)
-Study     : Informatics
-Interest  :
-  - Data Analytics
-  - Data Mining
-  - Artificial Intelligence
-  - Web Development
-  - Digital Transformation
-  - Information Systems
-  - Tech Enthusiast 
-```
-
-💼 ASN 
-
-🎓 Informatics Student
-
-📊 Data Analytics Enthusiast
-
-💻 Web Development Learner
-
-🏠 Former RTLH Surveyor & e-Monitoring Operator
-
-🚀 Passionate about Public Sector Digital Transformation
+- 🏢 Aparatur Sipil Negara (ASN)
+- 🎓 Mahasiswa Informatika
+- 📊 Tertarik pada Data Analytics & AI
+- 💻 Mengembangkan aplikasi web modern
+- 🚀 Mendukung transformasi digital pemerintahan
 
 ---
 
-# 🏷 Professional Badges
+## 🛠️ Teknologi
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nextjs,vue,vite,python,mysql,supabase,git,github,vscode" />
+</p>
+
+---
+
+## ⚡ Fokus Saat Ini
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/ASN-Indonesia-red?style=for-the-badge">
-<img src="https://img.shields.io/badge/Informatics-Student-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Data-Analytics-success?style=for-the-badge">
-<img src="https://img.shields.io/badge/Data-Mining-orange?style=for-the-badge">
-<img src="https://img.shields.io/badge/Artificial-Intelligence-yellow?style=for-the-badge">
-<img src="https://img.shields.io/badge/Web-Development-black?style=for-the-badge">
-<img src="https://img.shields.io/badge/Open%20Source-Enthusiast-green?style=for-the-badge">
+<img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs"/>
+
+<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/>
+
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Data_Analytics-2196F3?style=for-the-badge"/>
 
 </p>
 
 ---
 
-# 🌐 Connect With Me
+## 📊 Statistik GitHub
 
 <p align="center">
-
-<a href="https://github.com/">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
-</a>
-
-<a href="https://www.instagram.com/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?show_icons=true&theme=tokyonight" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
-# 🚀 Tech Stack & Tools
+## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html" />
-<img src="https://skillicons.dev/icons?i=css" />
-<img src="https://skillicons.dev/icons?i=javascript" />
-<img src="https://skillicons.dev/icons?i=typescript" />
-<img src="https://skillicons.dev/icons?i=bootstrap" />
-<img src="https://skillicons.dev/icons?i=react" />
-<img src="https://skillicons.dev/icons?i=nextjs" />
-<img src="https://skillicons.dev/icons?i=vue" />
-<img src="https://skillicons.dev/icons?i=vite" />
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://skillicons.dev/icons?i=mysql" />
-<img src="https://skillicons.dev/icons?i=supabase" />
-<img src="https://skillicons.dev/icons?i=firebase" />
-<img src="https://skillicons.dev/icons?i=git" />
-<img src="https://skillicons.dev/icons?i=github" />
-<img src="https://skillicons.dev/icons?i=vscode" />
-
+  <img src="https://streak-stats.demolab.com?theme=tokyonight" />
 </p>
 
 ---
 
-# ⚡ Development Stack
+## ☕ Powered By Coffee
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-
-<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D">
-
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
-
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white">
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-
-</p>
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=ramaekayudha&show_icons=true&theme=tokyonight"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramaekayudha&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ramaekayudha&theme=tokyonight" />
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ramaekayudha&theme=tokyo-night" />
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ramaekayudha&theme=tokyonight&column=4&margin-w=15&margin-h=15" />
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 🎓 Academic Information System
-
-Academic management application built with:
-
-- HTML
-- CSS
-- JavaScript
-- LocalStorage
-- Chart.js
-
-### Features
-
-✅ Authentication
-
-✅ Student Profile
-
-✅ Subject Management
-
-✅ Attendance System
-
-✅ Schedule Manager
-
-✅ Grade Processing
-
-✅ GPA Calculation
-
-✅ Export PDF
-
-✅ Export Excel
-
-✅ Analytics Dashboard
-
----
-
-## 🌐 Digital Curriculum Vitae
-
-Personal web portfolio featuring:
-
-- Professional Profile
-- ASN Career History
-- Academic Background
-- Certifications
-- Skills & Competencies
-- Contact Form
-- Responsive Design
-
----
-
-# 🏅 Certifications
-
-📜 More than **29 Courses & Certifications**
-
-Including:
-
-✅ Digital Talent Scholarship
-
-✅ Data Analytics Fundamentals
-
-✅ AI Security Fundamentals
-
-✅ Data Processing & Visualization
-
-✅ Public Sector Digital Skills
-
-✅ Information Technology Essentials
-
----
-
-# 🎯 2027 Goals
-
-- 🎓 Complete Informatics Degree
-- 📊 Master Data Analytics
-- 🤖 Learn AI Implementation
-- 🌐 Build Full Stack Applications
-- 🛠 Create Government Support Systems
-- 🚀 Contribute to Open Source Projects
-
----
-
-# 🐍 Contribution Snake
-
-> Create the GitHub Action first to activate this animation.
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-
-</p>
-
----
-
-# 💡 Daily Inspiration
-
-<p align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight">
-
-</p>
-
----
-
-# ☕ Fun Fact
-
-```text
-while(alive){
-   learn();
-   improve();
-   build();
-   repeat();
-}
-```
-
----
-
-# 📊 GitHub Profile Summary
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramaekayudha&theme=tokyonight"/>
-
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="250" />
 </p>
 
 <p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramaekayudha&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramaekayudha&theme=tokyonight"/>
-
+☕ Kode • Kopi • Belajar • Ulangi
 </p>
 
-<div align="center">
+---
 
-### ⭐ Thanks for visiting my profile ⭐
+## 💡 Motto
 
-*"Learning never exhausts the mind. Every line of code and every dataset is a step toward innovation."*
+> "Belajar tidak pernah menguras pikiran. Setiap baris kode dan setiap kumpulan data adalah langkah menuju inovasi."
 
-</div>
+---
+
+<p align="center">
+⭐ Terima kasih telah berkunjung ⭐
+</p>
