@@ -12,26 +12,17 @@ ASN • Mahasiswa Informatika • Data Analytics • Tech Enthusiast
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=ASN+%7C+Mahasiswa+Informatika;Data+Analytics+Enthusiast;Web+Developer;Next.js+%7C+Vue.js+%7C+Supabase;Selalu+Belajar+Hal+Baru+🚀" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?label=Pengunjung+Profil&style=for-the-badge&color=0e75b6" />
-</p>
-
----
 
 ## 🚀 
 
 - 🏢 Aparatur Sipil Negara (ASN)
 - 🎓 Mahasiswa Informatika
 
----
-
 ## 🛠️ 
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nextjs,vue,vite,python,mysql,supabase,git,github,vscode" />
 </p>
-
----
 
 ## ⚡
 
@@ -48,9 +39,6 @@ ASN • Mahasiswa Informatika • Data Analytics • Tech Enthusiast
 <img src="https://img.shields.io/badge/Data_Analytics-2196F3?style=for-the-badge"/>
 
 </p>
-
-
-
 
 <p align="center">
   <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="250" />
