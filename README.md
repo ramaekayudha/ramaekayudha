@@ -14,30 +14,16 @@ ASN • Informatics • Data Analytics • Tech Enthusiast
 
 
 ## 🚀 
-
 - 🏢 ASN
 - 🎓 Informatics
 
-## 🛠️ 
-
+##
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nextjs,vue,vite,python,mysql,supabase,git,github,vscode" />
-</p>
-
-## ⚡
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs"/>
-
-<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/>
-
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Data_Analytics-2196F3?style=for-the-badge"/>
-
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,php,c,cpp,bash" />
+<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,react,nextjs,vue,vite,nuxtjs,threejs" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,mysql,postgresql,mongodb" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma,postman,npm,yarn" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,anaconda" />
 </p>
 
 <p align="center">
