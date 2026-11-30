@@ -1,9 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=Rama%20Eka%20Yudha&fontSize=50&fontColor=ffffff&animation=fadeIn" />
-</p>
-
-##
-<p align="center">
   <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="250" />
 </p>
 <p align="center">
@@ -27,4 +22,3 @@
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma,postman,npm,yarn" />
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,anaconda" />
 </p>
----
