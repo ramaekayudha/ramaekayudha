@@ -35,8 +35,6 @@ ASN • Informatics • Data Analytics • Tech Enthusiast
 ☕ Code • Coffee • Learn • Repeat
 </p>
 
----
-
 ##
 <p align="center">
 
